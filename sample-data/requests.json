@@ -1,0 +1,180 @@
+[
+  {
+    "_id": "674f1a2b3c4d5e6f78901290",
+    "requestNumber": "REQ-20241203-0001",
+    "requestTypeId": "674f1a2b3c4d5e6f78901270",
+    "requestTypeName": "Xác nhận sinh viên",
+    "studentId": "674f1a2b3c4d5e6f78901260",
+    "studentName": "Nguyễn Văn A",
+    "studentCode": "SV001",
+    "studentClass": "CNTT01",
+    "studentFaculty": "Khoa Công nghệ thông tin",
+    "formData": {
+      "reason": "Làm hồ sơ xin việc tại công ty ABC",
+      "organization": "Công ty TNHH ABC",
+      "copies": 2,
+      "urgentRequest": false
+    },
+    "status": "IN_PROGRESS",
+    "currentStepId": "step_faculty_review",
+    "currentApprovalLevel": 2,
+    "currentAssigneeId": "674f1a2b3c4d5e6f78901242",
+    "currentAssigneeName": "Trần Thị Hoa",
+    "submittedAt": "2024-12-03T09:00:00Z",
+    "expectedCompletionDate": "2024-12-10T17:00:00Z",
+    "actualCompletionDate": null,
+    "priority": 2,
+    "isUrgent": false,
+    "processingFee": 20000,
+    "paymentStatus": "PAID",
+    "approvalHistory": [
+      {
+        "level": 1,
+        "stepId": "step_advisor_review",
+        "approverId": "674f1a2b3c4d5e6f78901250",
+        "approverName": "Lê Văn Minh",
+        "action": "APPROVED",
+        "comment": "Hồ sơ đầy đủ, sinh viên đang học tốt",
+        "timestamp": "2024-12-03T10:30:00Z",
+        "processingTime": 90
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att_001",
+        "fileName": "cccd_nguyen_van_a.pdf",
+        "fileSize": 2048576,
+        "uploadedAt": "2024-12-03T09:05:00Z"
+      }
+    ],
+    "notes": "Sinh viên cần gấp để nộp hồ sơ vào tuần sau",
+    "createdAt": "2024-12-03T09:00:00Z",
+    "updatedAt": "2024-12-03T10:30:00Z",
+    "createdBy": "674f1a2b3c4d5e6f78901260",
+    "updatedBy": "674f1a2b3c4d5e6f78901250"
+  },
+  {
+    "_id": "674f1a2b3c4d5e6f78901291",
+    "requestNumber": "REQ-20241203-0002",
+    "requestTypeId": "674f1a2b3c4d5e6f78901271",
+    "requestTypeName": "Tạm nghỉ học",
+    "studentId": "674f1a2b3c4d5e6f78901261",
+    "studentName": "Trần Thị B",
+    "studentCode": "SV002",
+    "studentClass": "CNTT02",
+    "studentFaculty": "Khoa Công nghệ thông tin",
+    "formData": {
+      "reason": "Lý do sức khỏe",
+      "detailReason": "Cần phẫu thuật và nghỉ dưỡng trong 6 tháng",
+      "fromSemester": "HK2 2024-2025",
+      "toSemester": "HK1 2025-2026",
+      "contactInfo": "123 Đường ABC, Quận 1, TP.HCM - 0987654325"
+    },
+    "status": "SUBMITTED",
+    "currentStepId": "step_advisor_review",
+    "currentApprovalLevel": 1,
+    "currentAssigneeId": "674f1a2b3c4d5e6f78901250",
+    "currentAssigneeName": "Lê Văn Minh",
+    "submittedAt": "2024-12-03T14:00:00Z",
+    "expectedCompletionDate": "2024-12-13T17:00:00Z",
+    "actualCompletionDate": null,
+    "priority": 1,
+    "isUrgent": false,
+    "processingFee": 0,
+    "paymentStatus": "NOT_REQUIRED",
+    "approvalHistory": [],
+    "attachments": [
+      {
+        "id": "att_002",
+        "fileName": "giay_bac_si.pdf",
+        "fileSize": 1024000,
+        "uploadedAt": "2024-12-03T14:05:00Z"
+      }
+    ],
+    "notes": "Có giấy chứng nhận từ bác sĩ",
+    "createdAt": "2024-12-03T14:00:00Z",
+    "updatedAt": "2024-12-03T14:00:00Z",
+    "createdBy": "674f1a2b3c4d5e6f78901261",
+    "updatedBy": "674f1a2b3c4d5e6f78901261"
+  },
+  {
+    "_id": "674f1a2b3c4d5e6f78901292",
+    "requestNumber": "REQ-20241201-0001",
+    "requestTypeId": "674f1a2b3c4d5e6f78901270",
+    "requestTypeName": "Xác nhận sinh viên",
+    "studentId": "674f1a2b3c4d5e6f78901260",
+    "studentName": "Nguyễn Văn A",
+    "studentCode": "SV001",
+    "studentClass": "CNTT01",
+    "studentFaculty": "Khoa Công nghệ thông tin",
+    "formData": {
+      "reason": "Xin visa du học",
+      "organization": "Đại sứ quán Hàn Quốc",
+      "copies": 3,
+      "urgentRequest": true
+    },
+    "status": "COMPLETED",
+    "currentStepId": "completed",
+    "currentApprovalLevel": 3,
+    "currentAssigneeId": null,
+    "currentAssigneeName": null,
+    "submittedAt": "2024-12-01T08:00:00Z",
+    "expectedCompletionDate": "2024-12-08T17:00:00Z",
+    "actualCompletionDate": "2024-12-02T16:30:00Z",
+    "priority": 3,
+    "isUrgent": true,
+    "processingFee": 20000,
+    "paymentStatus": "PAID",
+    "approvalHistory": [
+      {
+        "level": 1,
+        "stepId": "step_advisor_review",
+        "approverId": "674f1a2b3c4d5e6f78901250",
+        "approverName": "Lê Văn Minh",
+        "action": "APPROVED",
+        "comment": "Sinh viên có thành tích học tập tốt",
+        "timestamp": "2024-12-01T10:00:00Z",
+        "processingTime": 120
+      },
+      {
+        "level": 2,
+        "stepId": "step_faculty_review",
+        "approverId": "674f1a2b3c4d5e6f78901242",
+        "approverName": "Trần Thị Hoa",
+        "action": "APPROVED",
+        "comment": "Đồng ý cấp xác nhận",
+        "timestamp": "2024-12-02T09:00:00Z",
+        "processingTime": 60
+      },
+      {
+        "level": 3,
+        "stepId": "step_training_review",
+        "approverId": "674f1a2b3c4d5e6f78901240",
+        "approverName": "Nguyễn Văn Quản",
+        "action": "APPROVED",
+        "comment": "Đã cấp giấy xác nhận",
+        "timestamp": "2024-12-02T16:30:00Z",
+        "processingTime": 30
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att_003",
+        "fileName": "cccd_nguyen_van_a.pdf",
+        "fileSize": 2048576,
+        "uploadedAt": "2024-12-01T08:05:00Z"
+      },
+      {
+        "id": "att_004",
+        "fileName": "anh_3x4.jpg",
+        "fileSize": 512000,
+        "uploadedAt": "2024-12-01T08:06:00Z"
+      }
+    ],
+    "notes": "Đã hoàn thành và gửi giấy xác nhận cho sinh viên",
+    "createdAt": "2024-12-01T08:00:00Z",
+    "updatedAt": "2024-12-02T16:30:00Z",
+    "createdBy": "674f1a2b3c4d5e6f78901260",
+    "updatedBy": "674f1a2b3c4d5e6f78901240"
+  }
+]

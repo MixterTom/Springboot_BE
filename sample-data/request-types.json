@@ -1,0 +1,179 @@
+[
+  {
+    "_id": "674f1a2b3c4d5e6f78901270",
+    "code": "XAC_NHAN_SV",
+    "name": "Xác nhận sinh viên",
+    "description": "Đơn xin xác nhận tình trạng sinh viên để làm thủ tục hành chính",
+    "category": "ADMINISTRATIVE",
+    "status": "ACTIVE",
+    "formFields": [
+      {
+        "name": "reason",
+        "label": "Lý do xin xác nhận",
+        "type": "TEXT",
+        "required": true,
+        "placeholder": "VD: Làm hồ sơ xin việc, xin visa..."
+      },
+      {
+        "name": "organization",
+        "label": "Tổ chức yêu cầu",
+        "type": "TEXT",
+        "required": true,
+        "placeholder": "VD: Công ty ABC, Đại sứ quán..."
+      },
+      {
+        "name": "copies",
+        "label": "Số bản cần",
+        "type": "NUMBER",
+        "required": true,
+        "defaultValue": 1,
+        "min": 1,
+        "max": 5
+      },
+      {
+        "name": "urgentRequest",
+        "label": "Yêu cầu gấp",
+        "type": "BOOLEAN",
+        "required": false,
+        "defaultValue": false
+      }
+    ],
+    "workflowId": "674f1a2b3c4d5e6f78901280",
+    "estimatedProcessingDays": 7,
+    "processingFee": 20000,
+    "requiredDocuments": [
+      "Bản sao CCCD/CMND",
+      "Ảnh 3x4 (2 ảnh)"
+    ],
+    "conditions": [
+      "Sinh viên đang theo học tại trường",
+      "Không có nợ học phí"
+    ],
+    "createdAt": "2024-12-01T08:00:00Z",
+    "updatedAt": "2024-12-01T08:00:00Z"
+  },
+  {
+    "_id": "674f1a2b3c4d5e6f78901271",
+    "code": "TAM_NGHI_HOC",
+    "name": "Tạm nghỉ học",
+    "description": "Đơn xin tạm nghỉ học có thời hạn",
+    "category": "ACADEMIC",
+    "status": "ACTIVE",
+    "formFields": [
+      {
+        "name": "reason",
+        "label": "Lý do tạm nghỉ",
+        "type": "SELECT",
+        "required": true,
+        "options": [
+          "Lý do sức khỏe",
+          "Lý do kinh tế",
+          "Lý do gia đình",
+          "Đi làm",
+          "Khác"
+        ]
+      },
+      {
+        "name": "detailReason",
+        "label": "Lý do chi tiết",
+        "type": "TEXTAREA",
+        "required": true,
+        "placeholder": "Mô tả chi tiết lý do tạm nghỉ học"
+      },
+      {
+        "name": "fromSemester",
+        "label": "Từ học kỳ",
+        "type": "TEXT",
+        "required": true,
+        "placeholder": "VD: HK1 2024-2025"
+      },
+      {
+        "name": "toSemester",
+        "label": "Đến học kỳ",
+        "type": "TEXT",
+        "required": true,
+        "placeholder": "VD: HK2 2024-2025"
+      },
+      {
+        "name": "contactInfo",
+        "label": "Thông tin liên hệ trong thời gian nghỉ",
+        "type": "TEXT",
+        "required": true,
+        "placeholder": "Địa chỉ, số điện thoại"
+      }
+    ],
+    "workflowId": "674f1a2b3c4d5e6f78901281",
+    "estimatedProcessingDays": 10,
+    "processingFee": 0,
+    "requiredDocuments": [
+      "Đơn xin tạm nghỉ học",
+      "Giấy tờ chứng minh lý do (nếu có)"
+    ],
+    "conditions": [
+      "Đã hoàn thành ít nhất 1 học kỳ",
+      "Không vi phạm quy chế sinh viên"
+    ],
+    "createdAt": "2024-12-01T08:00:00Z",
+    "updatedAt": "2024-12-01T08:00:00Z"
+  },
+  {
+    "_id": "674f1a2b3c4d5e6f78901272",
+    "code": "HOC_LAI",
+    "name": "Học lại môn học",
+    "description": "Đơn xin đăng ký học lại các môn học bị điểm F hoặc muốn cải thiện điểm",
+    "category": "ACADEMIC",
+    "status": "ACTIVE",
+    "formFields": [
+      {
+        "name": "subjects",
+        "label": "Danh sách môn học lại",
+        "type": "TEXTAREA",
+        "required": true,
+        "placeholder": "Liệt kê các môn học cần học lại (mã môn, tên môn, số tín chỉ)"
+      },
+      {
+        "name": "reason",
+        "label": "Lý do học lại",
+        "type": "SELECT",
+        "required": true,
+        "options": [
+          "Điểm F",
+          "Cải thiện điểm",
+          "Vắng thi không phép",
+          "Khác"
+        ]
+      },
+      {
+        "name": "semester",
+        "label": "Học kỳ đăng ký học lại",
+        "type": "TEXT",
+        "required": true,
+        "placeholder": "VD: HK2 2024-2025"
+      },
+      {
+        "name": "paymentMethod",
+        "label": "Hình thức thanh toán học phí",
+        "type": "SELECT",
+        "required": true,
+        "options": [
+          "Chuyển khoản",
+          "Tiền mặt",
+          "Học bổng"
+        ]
+      }
+    ],
+    "workflowId": "674f1a2b3c4d5e6f78901282",
+    "estimatedProcessingDays": 5,
+    "processingFee": 50000,
+    "requiredDocuments": [
+      "Bảng điểm hiện tại",
+      "Biên lai nộp học phí học lại"
+    ],
+    "conditions": [
+      "Đã có kết quả học tập chính thức",
+      "Nộp đủ học phí học lại"
+    ],
+    "createdAt": "2024-12-01T08:00:00Z",
+    "updatedAt": "2024-12-01T08:00:00Z"
+  }
+]

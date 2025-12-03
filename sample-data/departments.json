@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "674f1a2b3c4d5e6f78901234",
+    "code": "PHONG_DAO_TAO",
+    "name": "Phòng Đào tạo",
+    "type": "DEPARTMENT",
+    "parentId": null,
+    "childIds": [],
+    "headId": "674f1a2b3c4d5e6f78901240",
+    "staffIds": ["674f1a2b3c4d5e6f78901240", "674f1a2b3c4d5e6f78901241"],
+    "allowedRequestTypes": ["ALL"],
+    "approvalLevel": 3,
+    "status": "ACTIVE",
+    "contactInfo": {
+      "email": "daotao@university.edu.vn",
+      "phone": "024-12345678",
+      "address": "Tầng 2, Nhà A1, Trường Đại học"
+    },
+    "createdAt": "2024-12-01T08:00:00Z",
+    "updatedAt": "2024-12-01T08:00:00Z"
+  },
+  {
+    "_id": "674f1a2b3c4d5e6f78901235",
+    "code": "KHOA_CNTT",
+    "name": "Khoa Công nghệ thông tin",
+    "type": "FACULTY",
+    "parentId": null,
+    "childIds": [],
+    "headId": "674f1a2b3c4d5e6f78901242",
+    "staffIds": ["674f1a2b3c4d5e6f78901242", "674f1a2b3c4d5e6f78901243"],
+    "allowedRequestTypes": ["XAC_NHAN_SV", "TAM_NGHI_HOC", "HOC_LAI"],
+    "approvalLevel": 2,
+    "status": "ACTIVE",
+    "contactInfo": {
+      "email": "cntt@university.edu.vn",
+      "phone": "024-12345679",
+      "address": "Tầng 3, Nhà B1, Trường Đại học"
+    },
+    "createdAt": "2024-12-01T08:00:00Z",
+    "updatedAt": "2024-12-01T08:00:00Z"
+  },
+  {
+    "_id": "674f1a2b3c4d5e6f78901236",
+    "code": "KHOA_KINH_TE",
+    "name": "Khoa Kinh tế",
+    "type": "FACULTY",
+    "parentId": null,
+    "childIds": [],
+    "headId": "674f1a2b3c4d5e6f78901244",
+    "staffIds": ["674f1a2b3c4d5e6f78901244", "674f1a2b3c4d5e6f78901245"],
+    "allowedRequestTypes": ["XAC_NHAN_SV", "TAM_NGHI_HOC", "HOC_LAI"],
+    "approvalLevel": 2,
+    "status": "ACTIVE",
+    "contactInfo": {
+      "email": "kinhte@university.edu.vn",
+      "phone": "024-12345680",
+      "address": "Tầng 4, Nhà C1, Trường Đại học"
+    },
+    "createdAt": "2024-12-01T08:00:00Z",
+    "updatedAt": "2024-12-01T08:00:00Z"
+  }
+]
