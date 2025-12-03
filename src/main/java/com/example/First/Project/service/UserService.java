@@ -38,7 +38,7 @@ public class UserService {
                 .toList();
     }
 
-    public UserResponse getUser(Long id) {
+    public UserResponse getUser(String id) {
         return toUserResponse(userRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("User not found")));
     }

@@ -7,7 +7,7 @@ import lombok.*;
 @AllArgsConstructor
 @Builder
 public class UserResponse {
-    private Long id;
+    private String id;
     private String username;
     private String email;
 }
